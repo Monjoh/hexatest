@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bvqspfn7nprce"]
+
+[ext_resource type="Script" uid="uid://d1xkiwup47tfx" path="res://scripts/core/test_hexagon.gd" id="1_ig7tw"]
+
+[node name="Main" type="Node3D" unique_id=2038067072]
+script = ExtResource("1_ig7tw")
+grid_width = 10
+grid_height = 12
+hex_size = 1.0
+
+[node name="GameCamera" type="Camera3D" parent="." unique_id=246859379]
+transform = Transform3D(1, 0, 0, 0, 0.34202015, 0.9396926, 0, -0.9396926, 0.34202015, 10, 10, 10)
+current = true
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=905400202]
+transform = Transform3D(0.70710677, 0.49999997, -0.49999997, 0, 0.70710677, 0.70710677, 0.70710677, -0.49999997, 0.49999997, 10, 15, 10)
